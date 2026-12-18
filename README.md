@@ -2,7 +2,7 @@
 
 # Richard J. Reyes
 
-### Controls Engineer · Independent Researcher · Software Developer
+### Independent Researcher · Wave Confinement Theory · Controls Engineer
 
 **Lean 4 formal mathematics · Nonlinear wave dynamics · Industrial controls · Scientific computing**
 
@@ -14,7 +14,7 @@
 
 </div>
 
-> **Richard J. Reyes** is a controls engineer and independent researcher working on **nonlinear partial differential equations, Lean 4 formal verification, wave dynamics, scientific computing, and industrial automation.** His mathematical work investigates precise existence, stability, spectral and geometric questions through proofs, counterexamples, and reproducible formalization. In parallel, he develops **Wave Confinement Theory (WCT)** as a proposed physical framework for confined oscillatory fields, with separate experimental and computational tests.
+> **Richard J. Reyes** is a controls engineer and independent researcher working on **nonlinear partial differential equations, Lean 4 formal verification, wave dynamics, scientific computing, and industrial automation.** His mathematical work investigates precise existence, stability, spectral and geometric questions through proofs, counterexamples, and reproducible formalization. He developed **Wave Confinement Theory (WCT)** beginning in 2025, a research program investigating confined oscillatory fields through mathematics, experiments and prospective empirical predictions. In December 2026, his frozen WCT-motivated chirp-mass prediction passed its preregistered test on 67 new GWTC-6.0 events without retuning (p = 0.0084).
 
 - **[Research website](https://rickyjreyes.github.io/):** accessible summaries, publication discovery, research-status labels, and the complete searchable archive.
 - **[Formal mathematics and manuscripts](https://github.com/rickyjreyes/math):** theorem statements, compiled papers, Lean 4 proofs, and counterexamples.
@@ -24,13 +24,14 @@
 
 ---
 
-## Research highlights (October 2026)
+## Research highlights (December 2026)
 
-The current research portfolio has two complementary tracks: **scope-precise mathematics with reproducible proofs** and **WCT-inspired physical and computational hypotheses tested against data and experiments**. Start with the checked mathematical statements rather than treating a numerical experiment or a broader physical proposal as the same kind of evidence.
+The current research portfolio has two complementary tracks: **scope-precise mathematics with reproducible proofs** and **WCT-inspired physical and computational hypotheses tested against data and experiments**. The portfolio combines mathematical proofs with reproducible empirical predictions, each evaluated against its stated assumptions and criteria.
 
 | Research area | Current result or scope | Check the evidence |
 |---|---|---|
-| **Lean 4 mathematics** | **14/14 original mathematical manuscripts** marked complete at the repository's defined manuscript scope. The latest manifest reports **136 project modules** and **2,522 theorem/lemma source declarations**, including supporting and private lemmas. These are verification inventory counts, not 2,522 independent discoveries. | [Mathematics hub](https://github.com/rickyjreyes/math) · [Formalization manifest](https://github.com/rickyjreyes/math/blob/main/lean/formalization.yaml) · [Certification review](https://github.com/rickyjreyes/math/blob/main/docs/ANALYTIC_CERTIFICATION_2026-10-30.md) |
+| **GWTC-6.0 prospective prediction** | **PASS_FUTURE_FROZEN_MODE**. Publicly frozen August 26, 2026, with protocol frozen October 14: k=9.7, scale recurrence ≈1.911, predicted phase 1.098 rad. On 67 new events, 2 log LR=5.5019, p=0.0084, descriptive fitted phase 1.078 rad. All original robustness tests reapplied unchanged passed. This supports the WCT-motivated phenomenological prediction under the tested framework; the physical mechanism remains unresolved. | [Original paper](https://doi.org/10.5281/zenodo.22256802) · [Validation report](https://github.com/rickyjreyes/GWTC/blob/main/validation/GWTC6_20261217/VALIDATION_REPORT.md) · [GWTC repository](https://github.com/rickyjreyes/GWTC) |
+| **Lean 4 mathematics** | **14/14 original mathematical manuscripts** marked complete at the repository's defined manuscript scope. The October 2026 manifest reported **136 project modules** and **2,522 theorem/lemma source declarations**, including supporting and private lemmas. These are verification inventory counts, not 2,522 independent discoveries. | [Mathematics hub](https://github.com/rickyjreyes/math) · [Formalization manifest](https://github.com/rickyjreyes/math/blob/main/lean/formalization.yaml) · [Certification review](https://github.com/rickyjreyes/math/blob/main/docs/ANALYTIC_CERTIFICATION_2026-10-30.md) |
 | **Fourth-order nonlinear PDEs** | For an explicitly defined cubic–quintic Hamiltonian on H²(ℝ²; ℂ): strict binding, existence and compactness of constrained minimizers, global H² evolution, and orbital stability under stated coefficient and mass hypotheses. These mathematical results do not automatically establish the wider WCT physical model. | [Papers and formal proofs](https://github.com/rickyjreyes/math#selected-mathematical-results) |
 | **Frozen D4 binding** | The actual prescribed 2D whole-space mass admits strict binding at **every** nontrivial split, with the exact analytic bound **I₂(μ) + I₂(m − μ) − I₂(m) > min(μ, m − μ)/400000**. The quantitative certificate uses rational arithmetic; this particular certificate is not a separate Lean formalization. | [Merged proof review, PR #51](https://github.com/rickyjreyes/geometry_of_resonance/pull/51) · [Full derivation](https://github.com/rickyjreyes/geometry_of_resonance/blob/main/docs/d4_frozen_review/PROOF.md) |
 | **Geometric and inverse-problem obstructions** | Results include a rank-at-most-two obstruction for a specified scalar-gradient Gram tensor and a local non-identifiability result for a 31-parameter spectral observation model. Conclusions retain their exact hypotheses and are not universal no-go statements. | [F08 and F09 in the mathematics catalogue](https://github.com/rickyjreyes/math/blob/main/CONTENTS.md) |
@@ -61,7 +62,7 @@ This rebuilds and verifies the 142-object registry, full SymPy audit, Lean forma
 
 ## Contents
 
-- [Research highlights (October 2026)](#research-highlights-october-2026)
+- [Research highlights (December 2026)](#research-highlights-december-2026)
 - [Reproduce WCT-2026.2](#reproduce-wct-20262)
 - [About](#about)
 - [The research idea](#the-research-idea)
@@ -80,7 +81,7 @@ Richard J. Reyes is a controls engineer and independent researcher working acros
 
 He holds a **B.S. in Computer Science from San José State University** and works in industrial refrigeration and process automation, including PLC logic, instrumentation, alarms, sequencing, networked HMIs, commissioning, and control-system troubleshooting.
 
-His research includes **independent mathematical analysis and Lean 4 formal verification** of nonlinear PDE, spectral, variational, and geometric questions. A separate, related program develops **Wave Confinement Theory (WCT)** and examines its physical hypotheses using symbolic calculations, simulations, open data, and experiments.
+His research includes **independent mathematical analysis and Lean 4 formal verification** of nonlinear PDE, spectral, variational, and geometric questions. He is the originator of **Wave Confinement Theory (WCT)**, developed since 2025 through symbolic calculations, simulations, open data, experiments and prospective predictions. His December 2026 GWTC-6.0 validation is a successful prospective test of a frozen WCT-motivated residual model. The primary result is approximately 2.4σ one-sided; full hierarchical population inference with injection-calibrated selection and independent researcher replication remain outstanding. [Read the validation report](https://github.com/rickyjreyes/GWTC/blob/main/validation/GWTC6_20261217/VALIDATION_REPORT.md).
 
 - **Research website:** [rickyjreyes.github.io](https://rickyjreyes.github.io/)
 - **ORCID:** [0009-0005-5975-8718](https://orcid.org/0009-0005-5975-8718)
@@ -123,7 +124,7 @@ For **formal mathematics**, begin with the **[mathematics repository](https://gi
 | **WCT physicist** | [Phase–Flux Field](https://zenodo.org/records/17578766) → [Rest Energy from Loop Curvature](https://zenodo.org/records/20533537) → [Koide Mass Relation](https://zenodo.org/records/17887562) → [Lepton Mass Spectrum](https://zenodo.org/records/18936949) |
 | **Computer scientist / complexity** | [Discrete Wave-Constrained Computation](https://zenodo.org/records/17732642) → [P vs NP in Curvature-Bounded Computation](https://zenodo.org/records/17743607) → [Resonance-Confinement Architecture for Safe AI](https://zenodo.org/records/17732661) |
 | **Experimentalist** | [Photon Resonance Confinement in Water Cavities](https://zenodo.org/records/17206381) → [Photodiode Protocol Ledger](https://zenodo.org/records/17957713) → [photodiode repo](https://github.com/rickyjreyes/photodiode) |
-| **Open-data / phenomenology** | [NIST Atomic Line List](https://zenodo.org/records/20435463) → [LHCb B⁰→K\*⁰μ⁺μ⁻ spectra](https://zenodo.org/records/20164333) → [Log-Periodic Deformation of C9(q²)](https://zenodo.org/records/19705254) |
+| **Open-data / phenomenology** | [GWTC-6.0 prospective validation](https://github.com/rickyjreyes/GWTC/blob/main/validation/GWTC6_20261217/VALIDATION_REPORT.md) → [NIST Atomic Line List](https://zenodo.org/records/20435463) → [LHCb B⁰→K\*⁰μ⁺μ⁻ spectra](https://zenodo.org/records/20164333) → [Log-Periodic Deformation of C9(q²)](https://zenodo.org/records/19705254) |
 
 ## Main research branches
 
@@ -135,6 +136,7 @@ For **formal mathematics**, begin with the **[mathematics repository](https://gi
 | **Executable symbolic audit** | [wct-sympy](https://github.com/rickyjreyes/wct-sympy) |
 | **Lean formalization** | [wct-lean](https://github.com/rickyjreyes/wct-lean) |
 | **Photodiode experiment and signal analysis** | [photodiode](https://github.com/rickyjreyes/photodiode) |
+| **Gravitational-wave prospective prediction** | [GWTC](https://github.com/rickyjreyes/GWTC) |
 | **Atomic spectra / Fe II log-cosine scan** | [NIST](https://github.com/rickyjreyes/NIST) |
 | **LHCb open-data spectral analysis** | [LHC](https://github.com/rickyjreyes/LHC) |
 | **WaveLock and CurvaChain research** | [Wavelock](https://github.com/rickyjreyes/Wavelock) |
